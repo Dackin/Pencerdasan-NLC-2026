@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://wij37t360w1v"]
+
+[ext_resource type="Script" uid="uid://bftqrggo6mk65" path="res://Assets/Scripts/player_controll.gd" id="1_7dd06"]
+[ext_resource type="Texture2D" uid="uid://b6dv0o6lokql8" path="res://Assets/Sprites/Character/Run/Run-Sheet.png" id="2_7dd06"]
+[ext_resource type="Script" uid="uid://b3tbfgu3fcryo" path="res://Assets/Scripts/player_animation.gd" id="2_23lac"]
+[ext_resource type="Texture2D" uid="uid://wdyu48q57no7" path="res://Assets/Sprites/Character/Jump-Start/Jump-Start-Sheet.png" id="3_38rej"]
+[ext_resource type="Texture2D" uid="uid://depvs4f2p8ty6" path="res://Assets/Sprites/Character/Jump-End/Jump-End-Sheet.png" id="4_t1xgp"]
+
+[sub_resource type="Animation" id="Animation_6cd4h"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/idle:region_rect")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 15.725, 78.31, 48)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Animation/run_right:region_rect")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 15.75, 78, 48)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Animation/jump_start:region_rect")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 15.725, 74, 48)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Animation/jump_fall:region_rect")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Rect2(0, 0, 74, 70)]
+}
+
+[sub_resource type="Animation" id="Animation_7dd06"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/idle:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(0, 15.725, 78.31, 48), Rect2(64, 15.725, 78.31, 48), Rect2(128, 15.725, 78.31, 48), Rect2(192, 15.725, 78.31, 48), Rect2(0, 15.725, 78.31, 48)]
+}
+
+[sub_resource type="Animation" id="Animation_23lac"]
+resource_name = "jump"
+length = 0.5
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/jump_start:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.15),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Rect2(60, 15.725, 74, 48), Rect2(120, 4.87, 74, 70.56), Rect2(180, 1.468, 74, 72.89)]
+}
+
+[sub_resource type="Animation" id="Animation_w3t24"]
+resource_name = "jump_2"
+length = 0.4
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/jump_fall:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Rect2(0, 0, 74, 70), Rect2(60, 0, 74, 65.105), Rect2(120, 0, 74, 65.105)]
+}
+
+[sub_resource type="Animation" id="Animation_t1xgp"]
+resource_name = "run_left"
+step = 0.25
+
+[sub_resource type="Animation" id="Animation_38rej"]
+resource_name = "run_right"
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/run_right:region_rect")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Rect2(0, 15.75, 78, 48), Rect2(80, 15.75, 78, 48), Rect2(160, 15.75, 78, 48), Rect2(240, 15.75, 78, 48), Rect2(320, 15.75, 78, 48), Rect2(400, 15.75, 78, 48), Rect2(480, 15.75, 78, 48), Rect2(560, 15.75, 78, 48), Rect2(0, 15.75, 78, 48)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_38rej"]
+_data = {
+&"RESET": SubResource("Animation_6cd4h"),
+&"idle": SubResource("Animation_7dd06"),
+&"jump": SubResource("Animation_23lac"),
+&"jump_2": SubResource("Animation_w3t24"),
+&"run_left": SubResource("Animation_t1xgp"),
+&"run_right": SubResource("Animation_38rej")
+}
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7dd06"]
+load_path = "res://.godot/imported/Idle-Sheet.png-17b217406b3d5ca78ab27b75f71474b2.ctex"
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7dd06"]
+
+[node name="player" type="CharacterBody2D" unique_id=114735243]
+script = ExtResource("1_7dd06")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=491544536]
+offset = Vector2(0, -23.93)
+zoom = Vector2(3.065, 3.942)
+
+[node name="Animation" type="Node2D" parent="." unique_id=1125933471]
+script = ExtResource("2_23lac")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animation" unique_id=293929651]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_38rej")
+
+[node name="idle" type="Sprite2D" parent="Animation" unique_id=340178288]
+visible = false
+position = Vector2(3.8146973e-06, 0)
+scale = Vector2(0.74358094, 0.6286963)
+texture = SubResource("CompressedTexture2D_7dd06")
+region_enabled = true
+region_rect = Rect2(0, 15.725, 78.31, 48)
+
+[node name="run_right" type="Sprite2D" parent="Animation" unique_id=639163026]
+visible = false
+position = Vector2(-3.8146973e-06, 0)
+scale = Vector2(0.744, 0.629)
+texture = ExtResource("2_7dd06")
+region_enabled = true
+region_rect = Rect2(0, 15.75, 78, 48)
+
+[node name="jump_start" type="Sprite2D" parent="Animation" unique_id=65577112]
+visible = false
+scale = Vector2(0.7, 0.6)
+texture = ExtResource("3_38rej")
+region_enabled = true
+region_rect = Rect2(0, 15.725, 74, 48)
+
+[node name="jump_fall" type="Sprite2D" parent="Animation" unique_id=1924776018]
+visible = false
+scale = Vector2(0.7, 0.6)
+texture = ExtResource("4_t1xgp")
+region_enabled = true
+region_rect = Rect2(0, 0, 74, 70)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=5857652]
+position = Vector2(-4, 1)
+shape = SubResource("CapsuleShape2D_7dd06")
